@@ -2,6 +2,10 @@
 
 Aplicação web desenvolvida para a disciplina de Desenvolvimento Front-End do IFMG – Campus Ibirité.
 
+## Aplicação
+
+[Acessar o projeto](https://tabuada-javascript-weld.vercel.app/)
+
 ## Funcionalidades
 
 - Gerar a tabuada de um número informado pelo usuário.
